@@ -25,9 +25,13 @@ Counts are calculated automatically. Publication year is separate from completio
 
 **Reading now** and **To read** each have independent pagination with two materials per page. Navigation appears only when there is more than one page. Counts show the full list totals; library filters do not affect these lists or their current pages.
 
+## Articles
+
+`articles.html` is a separate page for web articles and blog posts. Edit `articles.js`: each entry has `title`, `site`, `url`, `tags`, and `addedOn: "YYYY-MM-DD"`; `author`, `series`, and `note` are optional. Articles are sorted newest first by `addedOn`, grouped by month, and paginated 8 per page (`PAGE_SIZE` in `articles-app.js`). Search matches title, site, author, series, and note; tags work like the library tag selector. Articles do not affect the reading statistics on the main page.
+
 ## GitHub Pages
 
-Upload `index.html`, `styles.css`, `app.js`, `data.js`, `favicon.svg`, `.nojekyll`, and `assets/` to the repository root. In **Settings → Pages**, select **Deploy from a branch**, your branch, and **/(root)**. Save. Relative paths work with repository sites too.
+Upload `index.html`, `articles.html`, `styles.css`, `app.js`, `articles-app.js`, `data.js`, `articles.js`, `favicon.svg`, `.nojekyll`, and `assets/` to the repository root. In **Settings → Pages**, select **Deploy from a branch**, your branch, and **/(root)**. Save. Relative paths work with repository sites too.
 
 The page uses system fonts and has no external runtime dependencies.
 
